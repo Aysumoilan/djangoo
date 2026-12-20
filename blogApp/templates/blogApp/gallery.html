@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Photo Blog - Gallery{% endblock %}
+
+{% block content %}
+  <h1>Gallery</h1>
+  <div class="gallery-grid">
+    <figure class="gallery-card">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Morning mist over harbor">
+        <rect width="400" height="260" fill="#1d1f22" />
+        <circle cx="290" cy="85" r="34" fill="#f3efe6" />
+        <path d="M0 190 Q110 140 220 185 T400 175 L400 260 L0 260 Z" fill="#3a3f45" />
+      </svg>
+      <figcaption>01. Harbor Mist — Early morning coastal light.</figcaption>
+    </figure>
+
+    <figure class="gallery-card">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Old stone alley shadows">
+        <rect width="400" height="260" fill="#252320" />
+        <polygon points="60,260 175,40 225,40 340,260" fill="#ebe5d8" />
+        <rect x="0" y="210" width="400" height="50" fill="#141414" />
+      </svg>
+      <figcaption>02. Alley Geometry — High-contrast afternoon shadows.</figcaption>
+    </figure>
+
+    <figure class="gallery-card">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Mountain ridge at dusk">
+        <rect width="400" height="260" fill="#141619" />
+        <polygon points="0,260 130,115 245,260" fill="#5c5a55" />
+        <polygon points="165,260 300,85 400,260" fill="#d8d2c7" />
+      </svg>
+      <figcaption>03. Ridge Dusk — Last warm reflection on stone.</figcaption>
+    </figure>
+  </div>
+{% endblock %}

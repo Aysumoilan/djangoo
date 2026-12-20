@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Photo Blog{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'blogApp/css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/global.css' %}">
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a> |
+    <a href="/gallery/">Gallery</a> |
+    <a href="/equipment/">Equipment</a>
+  </nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <p>Photography Blog</p>
+  </footer>
+</body>
+</html>
